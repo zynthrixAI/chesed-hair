@@ -311,7 +311,7 @@ The user builds in their own Shopify Partners development store and transfers it
 - [x] **Black Friday sale (23 to 30 November 2026):** live since 20 November (Idea 5, automatic 30% discount scheduled).
 - [x] **Black Friday check, 23 November:** sale on by itself, 30% off in the cart; card prices fixed to match the cart's rounding.
 - [x] **Product page round, 26 November:** Buy it now, countdown, 30% off on product pages and cards, no spin wheel during the sale, white gap fixed.
-- [ ] **Black Friday check after 30 November:** all back to normal (banner, top bar, product page and card prices, Spin to win back), discount ended.
+- [x] **Black Friday check after 30 November (done 2 December):** all back to normal on the live site (normal top bar and banner, full prices, Spin to win back); the discount shows Expired in Shopify.
 - [ ] **New shades and types:** add #2, #27, #4/30, Virgin Light, Loose Wave and Chesed's other new wig types once their photos and details arrive.
 - [x] **Shopify theme:** checked every page in a browser; live on www.chesedhair.com since 29 October 2026.
 - [x] **Curly wigs back** (29 October, at the Kinky Curly prices).

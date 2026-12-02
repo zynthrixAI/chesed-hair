@@ -16,7 +16,7 @@ Updated 26 November 2026. These notes are on `main` (brought over from `black-fr
 - **To do:**
   - **Checked 23 November:** the sale switched on by itself (banner "Sale ends in", sale top bar, discount active). A test cart took 30% off a 24" 1B Body Wave ($229.95 to $160.97).
   - **Card prices were 1 cent low:** Shopify rounds the 30% discount down. Fixed and live on 23 November (the banner now takes off 30% rounded down, like the cart).
-  - After 30 November, check that it all switched back and the discount ended.
+  - **Checked 2 December:** it all switched back by itself (normal top bar and banner, full prices, Spin to win back) and the discount shows Expired.
 - **Design history** (branch `black-friday`, on GitHub since 20 November; not for `main`):
   - The v7 to v21 options are in `src/templates/partials/bf_more.html`; Option 07 is v9.
   - That branch's mock-up code shouldn't be merged into `main`.
@@ -32,7 +32,7 @@ Updated 26 November 2026. These notes are on `main` (brought over from `black-fr
 - **Buy it now on phones:** the bar that slides up at the bottom of the screen once the main buttons scroll away now has Buy it now (black) beside Add to bag (pink outline), half and half on phones (the price is left off there to fit). Coming back from checkout with the back button, the buttons work again (phones keep the page in memory with the button switched off).
 - **White gap fixed:** the details column stuck 150px down although the header doesn't stick.
 - **Scrolling on laptops (user's design, 26 November):** both columns stay on screen. Scrolling down moves the details (right) to their end first, then the photos (left), then the rest of the page; scrolling up moves the details back first, then the photos. It works from the page's normal scroll (mouse wheel, trackpad, keys). Replaces two earlier tries that day (columns scrolling separately under the mouse, then a normal page).
-- **Next time (paused 26 November, everything live, pushed and merged):** ask the user how the pinned scrolling feels on their laptop and whether Buy it now works on their phone (neither could be watched in the test browser). After 30 November, check that the sale switched off: banner, top bar, product page and card prices back to normal, Spin to win back, discount ended.
+- **Next time (paused 26 November, everything live, pushed and merged):** ask the user how the pinned scrolling feels on their laptop and whether Buy it now works on their phone (neither could be watched in the test browser). (The sale switch-off was checked on 2 December: all back to normal, discount expired.)
 - **All of it switches off after 30 November** (`html[data-bf]`). Screenshots: `D:\Work\Chesed Hair\Shopify\product-page-2026-11-26\`.
 
 ## Length photos with coloured dresses (23 November 2026, live)
