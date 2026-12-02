@@ -262,6 +262,20 @@ The user builds in their own Shopify Partners development store and transfers it
 - **24" price** (Chesed, 17 November 2026, pull request 42): black 24" is $229.95 (was the same as 22"), so 24" on the sheet is $114.95; the rest follows the usual maths. 74 wig prices changed on the store (24" only); every wig price on the store matches the catalogue.
 - **Preview site deleted** (user, 17 November 2026): it was only a design demo. Everything goes straight to the live store now.
 
+### Review request emails: research and mockups (2 December 2026, waiting on the client)
+- **Asked by the user:** follow-up emails asking customers for reviews, photos and videos.
+- **Research:** `D:\Work\Chesed Hair\reports\Review request email best practice.md` (notes in `D:\Work\Chesed Hair\research_notes\Review request email best practice\`). The report recommended Judge.me; **the user chose Resend** to send the emails.
+- **Plan:** 3 emails (7 days after delivery; a reminder 7 days later; a photo and video ask at about 3 weeks) plus a QR card in the box. Proposed rewards: 10% off for a review, $10 with a photo, $20 with a video, the same for every rating (FTC rule).
+- **Client explanation:** a short WhatsApp message (sent by the user), and the Claude Doc "Getting More Reviews and Customer Photos" (https://claude.ai/artifact/VCrkpSu1oo8T12u6gMkBu3).
+- **Mockups:** the first round was too plain for the user and was redone in a richer campaign style from their reference images. After one round of fixes the user approved all six designs:
+  - Email 1: A "Noir & peach", B "Blush magazine".
+  - Email 2: A "Full photo", B "Postcard from Eunji".
+  - Email 3: A "The shot list", B "Your look here".
+  - Canvas: https://claude.ai/artifact/C57dxPD8jgTZKmRx1w2Gx3 (version 17).
+  - Images: `D:\Work\Chesed Hair\Review email mockups\`.
+- **Waiting on the client:** which version of each email, the reward amounts, the return-window start (order date or delivery date), and their Instagram handle and hashtag.
+- **Still to build:** a review page and review storage, the Resend emails, and the trigger from Shopify orders.
+
 ### Length photos with coloured dresses (23 November 2026, live)
 - **Client asked** for the black dress on the length photos to change, so the hair ends show.
 - **Colours (user):** a different one per photo. Straight is soft ivory cream, Wavy soft sage green, Curly soft powder blue. Each crochet photo matches its wig photo.
@@ -311,7 +325,7 @@ The user builds in their own Shopify Partners development store and transfers it
 - [x] **Black Friday sale (23 to 30 November 2026):** live since 20 November (Idea 5, automatic 30% discount scheduled).
 - [x] **Black Friday check, 23 November:** sale on by itself, 30% off in the cart; card prices fixed to match the cart's rounding.
 - [x] **Product page round, 26 November:** Buy it now, countdown, 30% off on product pages and cards, no spin wheel during the sale, white gap fixed.
-- [ ] **Black Friday check after 30 November:** all back to normal (banner, top bar, product page and card prices, Spin to win back), discount ended.
+- [x] **Black Friday check after 30 November (done 2 December):** all back to normal on the live site (normal top bar and banner, full prices, Spin to win back); the discount shows Expired in Shopify.
 - [ ] **New shades and types:** add #2, #27, #4/30, Virgin Light, Loose Wave and Chesed's other new wig types once their photos and details arrive.
 - [x] **Shopify theme:** checked every page in a browser; live on www.chesedhair.com since 29 October 2026.
 - [x] **Curly wigs back** (29 October, at the Kinky Curly prices).
@@ -344,7 +358,7 @@ The full list sent to the client: `D:\Work\Chesed Hair\Shopify\what-we-need-from
 - [x] Order confirmation email (theme repo; the user pasted it in).
 - [ ] Menus as Shopify navigation, so Chesed can edit them (they're built into the theme for now).
 - [ ] Connect the theme repo to the store (Shopify's GitHub integration), so changes deploy from GitHub.
-- [ ] A reviews app (e.g. Judge.me) so new reviews come in on their own.
+- [ ] Review request emails with Resend (mockups approved by the user, 2 December; waiting on the client's choices), plus a review page and review storage so new reviews come in on their own.
 - [ ] Connect an email platform (e.g. Klaviyo) so the welcome wheel actually sends emails.
 - [x] Two-step sign-in on the user's Shopify account (authenticator app, 30 October).
 - [ ] Suggest a backup app (e.g. Rewind) to Chesed.

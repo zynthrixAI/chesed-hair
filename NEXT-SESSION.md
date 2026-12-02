@@ -1,8 +1,26 @@
 # Chesed Hair: pick up here
 
-Updated 26 November 2026. These notes are on `main` (brought over from `black-friday` on 23 November); the Black Friday mock-up code stays on the `black-friday` branch only. Read this, then [HANDOFF.md](HANDOFF.md) for setup and [PROJECT.md](PROJECT.md) for the full history.
+Updated 2 December 2026. These notes are on `main` (brought over from `black-friday` on 23 November); the Black Friday mock-up code stays on the `black-friday` branch only. Read this, then [HANDOFF.md](HANDOFF.md) for setup and [PROJECT.md](PROJECT.md) for the full history.
 
-## Black Friday sale: LIVE (20 November 2026)
+## Review request emails: WAITING ON THE CLIENT (2 December 2026)
+- **Plan:** three emails sent with **Resend** (the user's choice), plus a QR card in the box:
+  1. "How's the hair?" 7 days after delivery: tap a star, write an honest review.
+  2. A reminder 7 days later.
+  3. "Show us your install" about 3 weeks after delivery: asks for a photo or video.
+- **Thank-you rewards (proposed, not yet approved):** 10% off for a review, $10 with a photo, $20 with a video.
+- **FTC rule (16 CFR 465):** the same reward for every rating, low ratings get published, rewarded reviews are labelled, and photos are reused only with consent. CAN-SPAM: an unsubscribe link and the postal address in every email.
+- **Research:** `D:\Work\Chesed Hair\reports\Review request email best practice.md`.
+- **Client explanation:** sent by the user as a short WhatsApp message. The longer Claude Doc is "Getting More Reviews and Customer Photos" (https://claude.ai/artifact/VCrkpSu1oo8T12u6gMkBu3).
+- **Mockups:** 2 versions of each email, approved by the user. Design canvas (version 17): https://claude.ai/artifact/C57dxPD8jgTZKmRx1w2Gx3 (private: share it from its Share menu before sending the link). The canvas's files are in a temporary folder that can be cleared, so the canvas itself is the copy to keep.
+- **Images for the client:** `D:\Work\Chesed Hair\Review email mockups\` (6 PNGs, `Email 1 - Version A.png` to `Email 3 - Version B.png`), sent to the client for approval.
+- **Next, after the client answers:**
+  - Which version of each email they pick, and any changes.
+  - The reward amounts.
+  - Whether the return window counts from the order date or the delivery date.
+  - Their Instagram handle and hashtag.
+  - Then build it: a review page and somewhere to store reviews (neither exists yet), the emails in Resend, and the trigger from Shopify orders.
+
+## Black Friday sale: OVER (ran 23 to 30 November 2026)
 - **Live design: Idea 5** (v26, chosen by the client on 20 November): Option 07's giant photo-filled "30%" on the left, three fanned wig cards with sale prices on the right. It replaced Option 07 (v9) on the evening of 20 November.
 - **What switches by itself** (New York time):
   - **Until Mon 11/23:** a teaser top bar, and the sale banner with "Sale starts in" (banner live from 20 November, user).
@@ -16,7 +34,7 @@ Updated 26 November 2026. These notes are on `main` (brought over from `black-fr
 - **To do:**
   - **Checked 23 November:** the sale switched on by itself (banner "Sale ends in", sale top bar, discount active). A test cart took 30% off a 24" 1B Body Wave ($229.95 to $160.97).
   - **Card prices were 1 cent low:** Shopify rounds the 30% discount down. Fixed and live on 23 November (the banner now takes off 30% rounded down, like the cart).
-  - After 30 November, check that it all switched back and the discount ended.
+  - **Checked 2 December:** it all switched back by itself (normal top bar and banner, full prices, Spin to win back) and the discount shows Expired.
 - **Design history** (branch `black-friday`, on GitHub since 20 November; not for `main`):
   - The v7 to v21 options are in `src/templates/partials/bf_more.html`; Option 07 is v9.
   - That branch's mock-up code shouldn't be merged into `main`.
@@ -32,7 +50,7 @@ Updated 26 November 2026. These notes are on `main` (brought over from `black-fr
 - **Buy it now on phones:** the bar that slides up at the bottom of the screen once the main buttons scroll away now has Buy it now (black) beside Add to bag (pink outline), half and half on phones (the price is left off there to fit). Coming back from checkout with the back button, the buttons work again (phones keep the page in memory with the button switched off).
 - **White gap fixed:** the details column stuck 150px down although the header doesn't stick.
 - **Scrolling on laptops (user's design, 26 November):** both columns stay on screen. Scrolling down moves the details (right) to their end first, then the photos (left), then the rest of the page; scrolling up moves the details back first, then the photos. It works from the page's normal scroll (mouse wheel, trackpad, keys). Replaces two earlier tries that day (columns scrolling separately under the mouse, then a normal page).
-- **Next time (paused 26 November, everything live, pushed and merged):** ask the user how the pinned scrolling feels on their laptop and whether Buy it now works on their phone (neither could be watched in the test browser). After 30 November, check that the sale switched off: banner, top bar, product page and card prices back to normal, Spin to win back, discount ended.
+- **Confirmed by the user (2 December):** the pinned scrolling works on their laptop and Buy it now works on their phone. The sale switch-off was checked the same day: all back to normal, discount expired.
 - **All of it switches off after 30 November** (`html[data-bf]`). Screenshots: `D:\Work\Chesed Hair\Shopify\product-page-2026-11-26\`.
 
 ## Length photos with coloured dresses (23 November 2026, live)
@@ -110,7 +128,8 @@ Updated 26 November 2026. These notes are on `main` (brought over from `black-fr
 4. **Done by the user (29 October):** free shipping over $100, the policies (all 5 live, linked in the footer) and payments. **Georgia sales tax is the client's job**; no tax is charged until they set it up.
 5. **Waiting on the client:** `D:\Work\Chesed Hair\Shopify\what-we-need-from-chesed.md` (tax, business details, shipping times, photos, prices). Reviews and star ratings came from the client, confirmed in writing to the user.
 6. Textures: 10 in the catalogue, 7 on sale (Permed Straight, Wet & Wavy and Deep Wave are drafts waiting for photos, and hidden on Shopify).
-7. Later: menus as Shopify navigation, a reviews app (Judge.me), an email platform for the wheel, a backup app (Rewind).
+7. **Now:** the review request emails (see the top of this file), waiting on the client.
+8. Later: menus as Shopify navigation, an email platform for the wheel, a backup app (Rewind).
 
 ## Things to know
 - **GitHub and merging:** part of the end-to-end routine above (user, 26 November: "streamline this process"). Commit, push and merge without asking each time.
